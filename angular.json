@@ -22,7 +22,9 @@
               {
                 "glob": "**/*",
                 "input": "public"
-              }
+              },
+              "src/assets/images",
+              "src/assets/documents"
             ],
             "styles": [
               "src/styles.css"
